@@ -1,0 +1,6 @@
+# 可选：真实语义模型（CPU 推理）。不安装时系统自动使用 TF-IDF + 颜色直方图降级。
+# 安装约需 2GB 磁盘，首次下载约 1GB；下载前请阅读 README 的“启用真实模型”章节。
+sentence-transformers==3.3.1
+torch==2.5.1
+transformers==4.47.1
+huggingface_hub==0.26.5
